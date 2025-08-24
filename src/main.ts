@@ -1,9 +1,9 @@
-import { InstanceBase, runEntrypoint, InstanceStatus, SomeCompanionConfigField } from '@companion-module/base'
-import { GetConfigFields, type ModuleConfig } from './config.js'
-import { UpdateVariableDefinitions } from './variables.js'
-import { UpgradeScripts } from './upgrades.js'
-import { UpdateActions } from './actions.js'
-import { UpdateFeedbacks } from './feedbacks.js'
+import { InstanceBase, InstanceStatus, runEntrypoint, SomeCompanionConfigField } from '@companion-module/base'
+import { GetConfigFields, type ModuleConfig } from './config.ts'
+import { UpdateVariableDefinitions } from './variables.ts'
+import { UpgradeScripts } from './upgrades.ts'
+import { UpdateActions } from './actions.ts'
+import { UpdateFeedbacks } from './feedbacks.ts'
 
 export class ModuleInstance extends InstanceBase<ModuleConfig> {
 	config!: ModuleConfig // Setup in init()
